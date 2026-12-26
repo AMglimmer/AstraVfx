@@ -1,0 +1,22 @@
+[
+  {
+    "Author": "AM Astra",
+    "Name": "AM Astra VFX · 采集版",
+    "InternalName": "AstraVfx",
+    "AssemblyVersion": "0.6.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Punchline": "录制副本特效，一键打包对应的 ARR、ACT 战斗记录和 VFX 分卷。",
+    "Description": "启用插件后默认自动录制实战副本。输入 /astravfx 可关闭并记住选择，退本后点导出。日志只保存在本机，ARR 回放需手动开始。",
+    "RepoUrl": "https://github.com/AMglimmer/AstraVfx",
+    "DownloadLinkInstall": "https://github.com/AMglimmer/AstraVfx/releases/download/v0.6.0/AstraVfx-0.6.0-CN.zip",
+    "DownloadLinkUpdate": "https://github.com/AMglimmer/AstraVfx/releases/download/v0.6.0/AstraVfx-0.6.0-CN.zip",
+    "DownloadLinkTesting": "https://github.com/AMglimmer/AstraVfx/releases/download/v0.6.0/AstraVfx-0.6.0-CN.zip",
+    "LastUpdate": 1798275767,
+    "Tags": [
+      "VFX",
+      "ARR",
+      "AstraVfx"
+    ]
+  }
+]
